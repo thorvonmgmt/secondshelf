@@ -1,26 +1,30 @@
+@import url('https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap');
 @import "tailwindcss";
 
 @theme {
   --color-forest: #122416;
-  --color-forest-dark: #0D1C11;
+  --color-forest-dark: #0A170E;
   --color-forest-light: #1A3420;
+  --color-forest-border: #23432B;
   --color-sage: #B5D0A4;
-  --color-sage-light: #CDE2BF;
+  --color-sage-light: #D5E8C9;
   --color-sage-dark: #8CA97B;
-  --color-paper: #FAF9F5;
-  --color-paper-secondary: #F2F1EA;
+  --color-paper: #FAF8F3;
+  --color-paper-secondary: #F3EFE6;
   --color-paper-card: #FFFFFF;
-  --color-charcoal: #111812;
-  --color-muted: #586358;
-  --color-border-subtle: #E3E2D8;
+  --color-paper-border: #E2DDD1;
+  --color-charcoal: #111612;
+  --color-muted: #556255;
+  --color-muted-light: #7E8D7E;
 
-  --font-serif: "New York", Georgia, Cambria, "Times New Roman", Times, serif;
-  --font-sans: -apple-system, BlinkMacSystemFont, "SF Pro Display", "SF Pro Text", "Helvetica Neue", Arial, sans-serif;
+  --font-serif: "Instrument Serif", Georgia, Cambria, "Times New Roman", serif;
+  --font-sans: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
 }
 
 :root {
-  --background: #FAF9F5;
-  --foreground: #111812;
+  --background: #FAF8F3;
+  --foreground: #111612;
 }
 
 html {
@@ -28,30 +32,81 @@ html {
 }
 
 body {
-  background-color: #FAF9F5;
-  color: #111812;
-  font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "SF Pro Text", "Helvetica Neue", Arial, sans-serif;
+  background-color: #FAF8F3;
+  color: #111612;
+  font-family: var(--font-sans);
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
 }
 
 ::selection {
   background-color: #122416;
-  color: #FAF9F5;
+  color: #FAF8F3;
 }
 
-/* Minimal scrollbar */
+/* Minimal customized scrollbar */
 ::-webkit-scrollbar {
-  width: 5px;
-  height: 5px;
+  width: 6px;
+  height: 6px;
 }
 ::-webkit-scrollbar-track {
-  background: transparent;
+  background: #F3EFE6;
 }
 ::-webkit-scrollbar-thumb {
-  background: #D4D3C9;
+  background: #D1CAB9;
   border-radius: 9999px;
 }
 ::-webkit-scrollbar-thumb:hover {
-  background: #A6A59B;
+  background: #A8A18F;
+}
+
+/* Custom Range Slider styling for Calculator */
+input[type=range] {
+  -webkit-appearance: none;
+  appearance: none;
+  background: transparent;
+  cursor: pointer;
+}
+
+input[type=range]:focus {
+  outline: none;
+}
+
+input[type=range]::-webkit-slider-runnable-track {
+  background-color: #E2DDD1;
+  height: 6px;
+  border-radius: 9999px;
+}
+
+input[type=range]::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  margin-top: -6px;
+  background-color: #122416;
+  height: 18px;
+  width: 18px;
+  border-radius: 9999px;
+  border: 2px solid #FAF8F3;
+  box-shadow: 0 2px 5px rgba(18, 36, 22, 0.35);
+  transition: transform 0.15s ease, background-color 0.15s ease;
+}
+
+input[type=range]::-webkit-slider-thumb:hover {
+  transform: scale(1.18);
+  background-color: #1A3420;
+}
+
+input[type=range]::-moz-range-track {
+  background-color: #E2DDD1;
+  height: 6px;
+  border-radius: 9999px;
+}
+
+input[type=range]::-moz-range-thumb {
+  background-color: #122416;
+  height: 18px;
+  width: 18px;
+  border-radius: 9999px;
+  border: 2px solid #FAF8F3;
+  box-shadow: 0 2px 5px rgba(18, 36, 22, 0.35);
 }

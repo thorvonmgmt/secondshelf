@@ -30,7 +30,15 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="en" className="scroll-smooth">
-      <body className="min-h-screen bg-[#FAF9F5] text-[#111812] flex flex-col antialiased selection:bg-[#122416] selection:text-[#FAF9F5]">
+      <head>
+        <link rel="preconnect" href="https://fonts.googleapis.com" />
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossOrigin="anonymous" />
+        <link
+          href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap"
+          rel="stylesheet"
+        />
+      </head>
+      <body className="min-h-screen bg-[#FAF8F3] text-[#111612] flex flex-col antialiased selection:bg-[#122416] selection:text-[#FAF8F3]">
         <Header />
         <main className="flex-1">{children}</main>
         <Footer />
